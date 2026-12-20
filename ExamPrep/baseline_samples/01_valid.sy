@@ -1,0 +1,7 @@
+int f(int x){return x+1;}
+int main(){
+    int a[2]={1,2},i=0;
+    while(i<2){a[i]=f(a[i]);i=i+1;}
+    if(a[0]==2)printf("%d\n",a[1]);else;
+    return 0;
+}//x

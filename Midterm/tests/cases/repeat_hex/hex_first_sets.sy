@@ -1,0 +1,1 @@
+int f(int x){return x;}int main(){int a[0x2];a[0X0]=0xf;f(0XAf);return 0x0;}

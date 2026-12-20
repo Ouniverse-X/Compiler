@@ -1,0 +1,128 @@
+[
+  {
+    "name": "old_syntax",
+    "errors": ""
+  },
+  {
+    "name": "lex_comments",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_error_lines",
+    "errors": "3 a\n3 a\n",
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "old_missing_bracket",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "tier": "stress"
+  },
+  {
+    "name": "basic",
+    "errors": "",
+    "token_counts": {
+      "SHR": 1,
+      "SHL": 1
+    }
+  },
+  {
+    "name": "left_associativity",
+    "errors": "",
+    "shape": [
+      "((16>>1)<<2)"
+    ]
+  },
+  {
+    "name": "add_precedence",
+    "errors": "",
+    "shape": [
+      "((1+2)<<(3+4))"
+    ]
+  },
+  {
+    "name": "relation_precedence",
+    "errors": "",
+    "shape": [
+      "((1<<2)<(8>>1))"
+    ]
+  },
+  {
+    "name": "parenthesized_shift",
+    "errors": "",
+    "contains": [
+      "<ShiftExp>\n"
+    ]
+  },
+  {
+    "name": "const_entry",
+    "errors": ""
+  },
+  {
+    "name": "argument_return_first",
+    "errors": ""
+  },
+  {
+    "name": "index_assignment",
+    "errors": ""
+  },
+  {
+    "name": "base_layer_output",
+    "errors": "",
+    "counts": {
+      "ShiftExp": 1
+    }
+  },
+  {
+    "name": "lex_longest",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "SHL <<\nLEQ <=\nLSS <\nSHR >>\nGEQ >=\nGRE >\nSHL <<\nLSS <\nSHR >>\nGRE >\nSHL <<\nASSIGN =\n"
+  },
+  {
+    "name": "lex_comment_boundary",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "LSS <\nLSS <\nGRE >\nGRE >\n"
+  },
+  {
+    "name": "strings",
+    "errors": ""
+  },
+  {
+    "name": "missing_semicolon",
+    "errors": "2 i\n"
+  },
+  {
+    "name": "missing_paren",
+    "errors": "2 j\n"
+  },
+  {
+    "name": "missing_bracket",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "continuous_recovery",
+    "errors": "2 k\n3 j\n3 k\n3 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ]
+  },
+  {
+    "name": "stress_shift_chain",
+    "errors": "",
+    "tier": "stress",
+    "token_counts": {
+      "SHL": 179
+    },
+    "counts": {
+      "ShiftExp": 181
+    }
+  }
+]

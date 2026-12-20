@@ -1,0 +1,2 @@
+int f(){return 0B101;}
+int main(){return 0O7;}

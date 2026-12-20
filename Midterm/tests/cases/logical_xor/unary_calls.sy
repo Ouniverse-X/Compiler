@@ -1,0 +1,5 @@
+int f(int x){return x;}
+int main(){
+if(!f(1)^^-2);
+return 0;
+}

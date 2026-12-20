@@ -1,0 +1,1 @@
+char f(char c);int main(){return 0;}

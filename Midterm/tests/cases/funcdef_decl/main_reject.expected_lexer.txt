@@ -1,0 +1,5 @@
+INTTK int
+MAINTK main
+LPARENT (
+RPARENT )
+SEMICN ;

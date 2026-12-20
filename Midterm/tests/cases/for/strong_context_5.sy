@@ -1,0 +1,1 @@
+int main(){int i;while(1){for(i=0;i<3;i=i+1){switch(i){case 1:continue;default:break;}}break;}return 0;}

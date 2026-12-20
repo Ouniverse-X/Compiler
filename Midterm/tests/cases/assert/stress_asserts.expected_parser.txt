@@ -1,0 +1,2719 @@
+INTTK int
+MAINTK main
+LPARENT (
+RPARENT )
+LBRACE {
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+ASSERTTK assert
+LPARENT (
+INTCON 1
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<RelExp>
+<EqExp>
+<LAndExp>
+<LOrExp>
+<Cond>
+COMMA ,
+STRCON "ok"
+RPARENT )
+SEMICN ;
+<Stmt>
+RETURNTK return
+INTCON 0
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<Exp>
+SEMICN ;
+<Stmt>
+RBRACE }
+<Block>
+<MainFuncDef>
+<CompUnit>

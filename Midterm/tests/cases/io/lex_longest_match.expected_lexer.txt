@@ -1,0 +1,10 @@
+SHR >>
+GEQ >=
+GRE >
+SHL <<
+LEQ <=
+LSS <
+SHR >>
+GRE >
+SHL <<
+LSS <

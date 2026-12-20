@@ -1,0 +1,1 @@
+int f();int main(){int i=0;for(i=0;i<0xa;i=i+1){repeat do if(i);elif(0X1);else;while(0);until(i>=0x0);}return 0;}

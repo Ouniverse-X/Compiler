@@ -1,0 +1,1 @@
+int main(){int i;for(;;)if(i);else;return 0;}

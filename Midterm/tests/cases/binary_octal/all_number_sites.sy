@@ -1,0 +1,5 @@
+const int n=0b10;
+int main(){
+int a[0o2]={0B1,0O2};a[0b0]=a[0O1]+0b1;switch(0b1){case 0O1:break;}
+return 0;
+}

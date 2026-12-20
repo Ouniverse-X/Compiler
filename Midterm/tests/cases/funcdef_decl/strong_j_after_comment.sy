@@ -1,0 +1,3 @@
+int f(int x /* hi
+ there */
+;int main(){return 0;}

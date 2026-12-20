@@ -1,0 +1,4 @@
+int main(){
+int assertx=1;assert(assertx);
+return 0;
+}

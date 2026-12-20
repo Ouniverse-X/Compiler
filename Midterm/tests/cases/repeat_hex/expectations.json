@@ -1,0 +1,387 @@
+[
+  {
+    "name": "empty_body",
+    "errors": "",
+    "contains": [
+      "REPEATTK repeat\n",
+      "UNTILTK until\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "single",
+    "errors": "",
+    "contains": [
+      "REPEATTK repeat\n",
+      "UNTILTK until\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "block",
+    "errors": "",
+    "contains": [
+      "REPEATTK repeat\n",
+      "UNTILTK until\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "nested",
+    "errors": "",
+    "contains": [
+      "REPEATTK repeat\n",
+      "UNTILTK until\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "if_else",
+    "errors": "",
+    "contains": [
+      "REPEATTK repeat\n",
+      "UNTILTK until\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "hex_first_sets",
+    "errors": "",
+    "contains": [
+      "HEXCON 0XAf\n",
+      "HEXCON 0x0\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "prefix_identifier",
+    "errors": "",
+    "contains": [
+      "IDENFR repeatx\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_j",
+    "errors": "1 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_i",
+    "errors": "1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lexical_a",
+    "errors": "1 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "mixed_errors",
+    "errors": "2 a\n2 j\n2 i\n3 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_sequence",
+    "errors": "2 k\n3 k\n3 i\n4 a\n4 j\n6 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "Stmt": 4,
+      "MainFuncDef": 1,
+      "CompUnit": 1
+    }
+  },
+  {
+    "name": "strong_crlf_comments",
+    "errors": "4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_eof_without_newline",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_strings_comments",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_function_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_missing_double_rparen",
+    "errors": "2 j\n2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_after_comment",
+    "errors": "2 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_comment_boundaries",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_crlf_error_lines",
+    "errors": "4 a\n4 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress"
+  },
+  {
+    "name": "stress_many_statements",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "Stmt": 181
+    }
+  },
+  {
+    "name": "lex_hex_values",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "HEXCON 0x0\nHEXCON 0X0\nHEXCON 0xf\nHEXCON 0xF\nHEXCON 0xff\nHEXCON 0XAf\nHEXCON 0xabcdef\nHEXCON 0XABCDEF\nHEXCON 0x000A\nHEXCON 0x123456789abcdef\n",
+    "values": [
+      {
+        "lexeme": "0x0",
+        "category": "HEXCON",
+        "value": "0"
+      },
+      {
+        "lexeme": "0X0",
+        "category": "HEXCON",
+        "value": "0"
+      },
+      {
+        "lexeme": "0xf",
+        "category": "HEXCON",
+        "value": "15"
+      },
+      {
+        "lexeme": "0xF",
+        "category": "HEXCON",
+        "value": "15"
+      },
+      {
+        "lexeme": "0xff",
+        "category": "HEXCON",
+        "value": "255"
+      },
+      {
+        "lexeme": "0XAf",
+        "category": "HEXCON",
+        "value": "175"
+      },
+      {
+        "lexeme": "0xabcdef",
+        "category": "HEXCON",
+        "value": "11259375"
+      },
+      {
+        "lexeme": "0XABCDEF",
+        "category": "HEXCON",
+        "value": "11259375"
+      },
+      {
+        "lexeme": "0x000A",
+        "category": "HEXCON",
+        "value": "10"
+      },
+      {
+        "lexeme": "0x123456789abcdef",
+        "category": "HEXCON",
+        "value": "81985529216486895"
+      }
+    ]
+  },
+  {
+    "name": "lex_hex_at_eof",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "HEXCON 0XAf\n",
+    "values": [
+      {
+        "lexeme": "0XAf",
+        "category": "HEXCON",
+        "value": "175"
+      }
+    ]
+  },
+  {
+    "name": "lex_keywords",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "REPEATTK repeat\nIDENFR repeatx\nUNTILTK until\nIDENFR untilx\nIDENFR Repeat\n"
+  },
+  {
+    "name": "strong_context_0",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_1",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_2",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_3",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_4",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_5",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_return_call",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "values": [
+      {
+        "lexeme": "0XAf",
+        "category": "HEXCON",
+        "value": "175"
+      }
+    ]
+  },
+  {
+    "name": "strong_k_j_i",
+    "errors": "3 k\n3 i\n4 j\n4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "stress_nested",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "token_counts": {
+      "REPEATTK": 32,
+      "UNTILTK": 32
+    }
+  }
+]

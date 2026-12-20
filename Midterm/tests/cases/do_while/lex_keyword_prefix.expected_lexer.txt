@@ -1,0 +1,5 @@
+DOTK do
+IDENFR dox
+WHILETK while
+IDENFR whilex
+IDENFR Do

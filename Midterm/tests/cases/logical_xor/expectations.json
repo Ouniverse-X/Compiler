@@ -1,0 +1,123 @@
+[
+  {
+    "name": "old_syntax",
+    "errors": ""
+  },
+  {
+    "name": "lex_comments",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_error_lines",
+    "errors": "3 a\n3 a\n",
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "old_missing_bracket",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "tier": "stress"
+  },
+  {
+    "name": "basic",
+    "errors": "",
+    "counts": {
+      "LXorExp": 2
+    }
+  },
+  {
+    "name": "left_associativity",
+    "errors": "",
+    "shape": [
+      "((1^^0)^^1)"
+    ]
+  },
+  {
+    "name": "precedence",
+    "errors": "",
+    "shape": [
+      "(1||(0^^(1&&0)))"
+    ]
+  },
+  {
+    "name": "full_precedence",
+    "errors": "",
+    "shape": [
+      "((((((1+2)<4)==1)&&0)^^1)||0)"
+    ]
+  },
+  {
+    "name": "base_layer_output",
+    "errors": "",
+    "counts": {
+      "LXorExp": 2
+    }
+  },
+  {
+    "name": "nested_conditions",
+    "errors": "",
+    "token_counts": {
+      "XOR": 3
+    }
+  },
+  {
+    "name": "unary_calls",
+    "errors": ""
+  },
+  {
+    "name": "lex_longest",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "XOR ^^\nXOR ^^\nAND &&\nOR ||\nNEQ !=\n"
+  },
+  {
+    "name": "lex_comment_split",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "XOR ^^\nXOR ^^\nXOR ^^\n"
+  },
+  {
+    "name": "strings",
+    "errors": ""
+  },
+  {
+    "name": "missing_paren",
+    "errors": "2 j\n"
+  },
+  {
+    "name": "missing_body_semicolon",
+    "errors": "3 i\n"
+  },
+  {
+    "name": "missing_index",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "crlf_line",
+    "errors": ""
+  },
+  {
+    "name": "continuous_recovery",
+    "errors": "2 j\n4 j\n",
+    "contains": [
+      "RETURNTK return\n"
+    ]
+  },
+  {
+    "name": "stress_xor_chain",
+    "errors": "",
+    "tier": "stress",
+    "token_counts": {
+      "XOR": 179
+    },
+    "counts": {
+      "LXorExp": 180
+    }
+  }
+]

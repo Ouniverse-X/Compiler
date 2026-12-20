@@ -1,0 +1,4 @@
+int main(){
+if(1)assert(1);else while(0)assert(0,"zero");
+return 0;
+}

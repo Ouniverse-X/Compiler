@@ -1,0 +1,156 @@
+[
+  {
+    "name": "old_syntax",
+    "errors": ""
+  },
+  {
+    "name": "lex_comments",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_error_lines",
+    "errors": "3 a\n3 a\n",
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "old_missing_bracket",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "tier": "stress"
+  },
+  {
+    "name": "basic",
+    "errors": "",
+    "counts": {
+      "CaseStmt": 2,
+      "CaseLabel": 3
+    }
+  },
+  {
+    "name": "single_label_wrapper",
+    "errors": "",
+    "counts": {
+      "CaseLabel": 1,
+      "ConstExp": 1
+    },
+    "node_checks": [
+      {
+        "kind": "CaseLabel",
+        "children": [
+          "ConstExp"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "expression_labels",
+    "errors": "",
+    "counts": {
+      "CaseLabel": 4
+    },
+    "shape": [
+      "(1+(2*3))"
+    ]
+  },
+  {
+    "name": "empty_bodies",
+    "errors": "",
+    "counts": {
+      "CaseStmt": 3,
+      "CaseLabel": 3
+    }
+  },
+  {
+    "name": "multiple_statements",
+    "errors": ""
+  },
+  {
+    "name": "default_only",
+    "errors": "",
+    "counts": {
+      "CaseLabel": 0
+    }
+  },
+  {
+    "name": "empty_switch",
+    "errors": "",
+    "counts": {
+      "CaseStmt": 0,
+      "CaseLabel": 0
+    }
+  },
+  {
+    "name": "nested_switch",
+    "errors": "",
+    "counts": {
+      "CaseStmt": 4,
+      "CaseLabel": 4
+    }
+  },
+  {
+    "name": "parenthesized_label",
+    "errors": "",
+    "counts": {
+      "CaseLabel": 2
+    }
+  },
+  {
+    "name": "syntax_only_duplicates",
+    "errors": ""
+  },
+  {
+    "name": "lex_old_punctuation",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "CASETK case\nIDENFR case1\nDEFAULTTK default\nCOMMA ,\nCOLON :\nPLUS +\nMINU -\n"
+  },
+  {
+    "name": "missing_label_paren",
+    "errors": "2 j\n",
+    "counts": {
+      "CaseLabel": 2
+    }
+  },
+  {
+    "name": "missing_selector_paren",
+    "errors": "2 j\n"
+  },
+  {
+    "name": "missing_body_semicolon",
+    "errors": "3 i\n",
+    "counts": {
+      "CaseStmt": 2,
+      "CaseLabel": 3
+    }
+  },
+  {
+    "name": "missing_index",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "continuous_recovery",
+    "errors": "2 j\n3 j\n3 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "counts": {
+      "CaseStmt": 2,
+      "CaseLabel": 2
+    }
+  },
+  {
+    "name": "stress_labels",
+    "errors": "",
+    "tier": "stress",
+    "counts": {
+      "CaseStmt": 1,
+      "CaseLabel": 150
+    }
+  }
+]

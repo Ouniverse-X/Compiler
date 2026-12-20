@@ -1,0 +1,4 @@
+int main(){
+if(0b1<0o7&&0B0==0);
+return 0;
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "name": "old_syntax",
+    "errors": ""
+  },
+  {
+    "name": "lex_comments",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_error_lines",
+    "errors": "3 a\n3 a\n",
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "old_missing_bracket",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "tier": "stress"
+  },
+  {
+    "name": "prefixes",
+    "errors": "",
+    "token_counts": {
+      "BINCON": 2,
+      "OCTCON": 2
+    }
+  },
+  {
+    "name": "values_eof",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "BINCON 0b101\nBINCON 0B00011\nOCTCON 0o17\nOCTCON 0O0007\nBINCON 0b11111111111111111111111111111111111111111111111111111111111111111111111111111111\n",
+    "values": [
+      {
+        "lexeme": "0b101",
+        "category": "BINCON",
+        "value": "5"
+      },
+      {
+        "lexeme": "0B00011",
+        "category": "BINCON",
+        "value": "3"
+      },
+      {
+        "lexeme": "0o17",
+        "category": "OCTCON",
+        "value": "15"
+      },
+      {
+        "lexeme": "0O0007",
+        "category": "OCTCON",
+        "value": "7"
+      },
+      {
+        "lexeme": "0b11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+        "category": "BINCON",
+        "value": "1208925819614629174706175"
+      }
+    ]
+  },
+  {
+    "name": "decimal_regression",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "INTCON 0\nINTCON 007\nINTCON 19\nINTCON 101\n",
+    "values": [
+      {
+        "lexeme": "007",
+        "category": "INTCON",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "name": "return_first",
+    "errors": ""
+  },
+  {
+    "name": "argument_first",
+    "errors": ""
+  },
+  {
+    "name": "expression_statement_first",
+    "errors": ""
+  },
+  {
+    "name": "all_number_sites",
+    "errors": ""
+  },
+  {
+    "name": "unary_cast_parenthesis",
+    "errors": ""
+  },
+  {
+    "name": "condition",
+    "errors": ""
+  },
+  {
+    "name": "strings_comments",
+    "errors": ""
+  },
+  {
+    "name": "missing_semicolon",
+    "errors": "2 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ]
+  },
+  {
+    "name": "missing_paren",
+    "errors": "2 j\n"
+  },
+  {
+    "name": "missing_bracket",
+    "errors": "2 k\n"
+  },
+  {
+    "name": "continuous_recovery",
+    "errors": "2 k\n3 k\n3 i\n",
+    "counts": {
+      "CompUnit": 1,
+      "MainFuncDef": 1
+    }
+  },
+  {
+    "name": "crlf_line",
+    "errors": "3 i\n"
+  },
+  {
+    "name": "eof_no_newline",
+    "errors": ""
+  },
+  {
+    "name": "stress_numbers",
+    "errors": "",
+    "tier": "stress",
+    "token_counts": {
+      "BINCON": 100,
+      "OCTCON": 100
+    }
+  }
+]

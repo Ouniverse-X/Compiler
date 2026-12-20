@@ -1,0 +1,257 @@
+[
+  {
+    "name": "compound",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "postfix",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "array",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "call_and_expr",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "unary_regression",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "rbracket_rollback",
+    "errors": "1 k\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_i",
+    "errors": "1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "expression_out_of_scope",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": true
+  },
+  {
+    "name": "prefix_out_of_scope",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": true
+  },
+  {
+    "name": "strong_recovery_sequence",
+    "errors": "2 k\n3 k\n3 i\n4 a\n4 j\n6 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "Stmt": 4,
+      "MainFuncDef": 1,
+      "CompUnit": 1
+    }
+  },
+  {
+    "name": "strong_crlf_comments",
+    "errors": "4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_eof_without_newline",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_strings_comments",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_function_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_missing_double_rparen",
+    "errors": "2 j\n2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_after_comment",
+    "errors": "2 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_comment_boundaries",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_crlf_error_lines",
+    "errors": "4 a\n4 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress"
+  },
+  {
+    "name": "stress_many_statements",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "Stmt": 181
+    }
+  },
+  {
+    "name": "lex_longest_match",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "INC ++\nPLUSASSIGN +=\nPLUS +\nDEC --\nMINUSASSIGN -=\nMINU -\nINC ++\nPLUS +\nDEC --\nMINU -\n"
+  },
+  {
+    "name": "strong_context_0",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_1",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_2",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_3",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_context_4",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_multiple_k_i",
+    "errors": "3 k\n3 i\n4 k\n4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_array_expr_rollback",
+    "errors": "1 k\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "stress_updates",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "token_counts": {
+      "INC": 100,
+      "MINUSASSIGN": 100
+    }
+  }
+]

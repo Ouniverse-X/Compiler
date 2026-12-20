@@ -1,0 +1,5 @@
+ASSERTTK assert
+IDENFR assertx
+IDENFR _assert
+IDENFR ASSERT
+IDENFR assert1

@@ -1,0 +1,5 @@
+int main(){
+int x;
+while(0);else x=1
+return 0;
+}

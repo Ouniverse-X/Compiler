@@ -1,0 +1,267 @@
+[
+  {
+    "name": "old_syntax",
+    "errors": ""
+  },
+  {
+    "name": "lex_comments",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_error_lines",
+    "errors": "3 a\n3 a\n",
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "old_missing_bracket",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "tier": "stress"
+  },
+  {
+    "name": "basic",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "without_else",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "while_contains_if",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 1,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "if_contains_while",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "if",
+          "(",
+          ")"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 1,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "nested_whiles",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 1,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "two_elses",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 1,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "braces_change_owner",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 2,
+        "tokens": [
+          "while",
+          "(",
+          ")"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "else_contains_loop",
+    "errors": "",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 2,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "break_continue",
+    "errors": ""
+  },
+  {
+    "name": "lex_old_keywords",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "WHILETK while\nIDENFR whilex\nELSETK else\nIDENFR else1\n"
+  },
+  {
+    "name": "missing_paren",
+    "errors": "2 j\n"
+  },
+  {
+    "name": "missing_body_semicolon",
+    "errors": "3 i\n",
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "while",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "missing_else_semicolon",
+    "errors": "3 i\n"
+  },
+  {
+    "name": "missing_index",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "continuous_recovery",
+    "errors": "3 j\n4 i\n5 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ]
+  },
+  {
+    "name": "stress_sibling_loops",
+    "errors": "",
+    "tier": "stress",
+    "token_counts": {
+      "WHILETK": 120,
+      "ELSETK": 120
+    },
+    "counts": {
+      "Stmt": 361
+    }
+  }
+]

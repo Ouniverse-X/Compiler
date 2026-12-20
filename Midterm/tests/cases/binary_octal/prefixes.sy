@@ -1,0 +1,4 @@
+int main(){
+int a=0b0,b=0B101,c=0o0,d=0O17;
+return 0;
+}

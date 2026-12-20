@@ -1,0 +1,7 @@
+CASETK case
+IDENFR case1
+DEFAULTTK default
+COMMA ,
+COLON :
+PLUS +
+MINU -

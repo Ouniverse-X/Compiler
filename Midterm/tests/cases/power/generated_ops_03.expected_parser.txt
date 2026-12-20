@@ -1,0 +1,88 @@
+INTTK int
+MAINTK main
+LPARENT (
+RPARENT )
+LBRACE {
+INTTK int
+IDENFR x
+ASSIGN =
+INTCON 5
+<Number>
+<PrimaryExp>
+<UnaryExp>
+POW **
+INTCON 9
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<PowerExp>
+<PowerExp>
+<MulExp>
+DIV /
+INTCON 9
+<Number>
+<PrimaryExp>
+<UnaryExp>
+POW **
+INTCON 5
+<Number>
+<PrimaryExp>
+<UnaryExp>
+POW **
+INTCON 2
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<PowerExp>
+<PowerExp>
+<PowerExp>
+<MulExp>
+MULT *
+INTCON 9
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<PowerExp>
+<MulExp>
+DIV /
+INTCON 3
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<PowerExp>
+<MulExp>
+MOD %
+INTCON 5
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<PowerExp>
+<MulExp>
+MOD %
+INTCON 7
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<PowerExp>
+<MulExp>
+<AddExp>
+<Exp>
+<InitVal>
+<VarDef>
+SEMICN ;
+<VarDecl>
+RETURNTK return
+INTCON 0
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<PowerExp>
+<MulExp>
+<AddExp>
+<Exp>
+SEMICN ;
+<Stmt>
+RBRACE }
+<Block>
+<MainFuncDef>
+<CompUnit>

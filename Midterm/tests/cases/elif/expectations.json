@@ -1,0 +1,346 @@
+[
+  {
+    "name": "chain",
+    "errors": "",
+    "contains": [
+      "ELIFTK elif\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "nested",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "if",
+          "(",
+          ")"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 1,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "elif",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "outer",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_j",
+    "errors": "2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lexical_a",
+    "errors": "1 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "old_if_else",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "identifier_prefix",
+    "errors": "",
+    "contains": [
+      "IDENFR elifx\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "standalone_rejected",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": true
+  },
+  {
+    "name": "strong_recovery_sequence",
+    "errors": "2 k\n3 k\n3 i\n4 a\n4 j\n6 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "Stmt": 4,
+      "MainFuncDef": 1,
+      "CompUnit": 1
+    }
+  },
+  {
+    "name": "strong_crlf_comments",
+    "errors": "4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_eof_without_newline",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_strings_comments",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_function_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_missing_double_rparen",
+    "errors": "2 j\n2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_after_comment",
+    "errors": "2 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_comment_boundaries",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_crlf_error_lines",
+    "errors": "4 a\n4 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress"
+  },
+  {
+    "name": "stress_many_statements",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "Stmt": 181
+    }
+  },
+  {
+    "name": "strong_unbraced_binding",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "if",
+          "(",
+          ")"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 1,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "elif",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_braced_binding",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "elif",
+          "(",
+          ")",
+          "else"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 2,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "elif",
+          "(",
+          ")"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_nested_elif_body",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "node_checks": [
+      {
+        "kind": "Stmt",
+        "index": 0,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "elif",
+          "(",
+          ")"
+        ]
+      },
+      {
+        "kind": "Stmt",
+        "index": 2,
+        "tokens": [
+          "if",
+          "(",
+          ")",
+          "elif",
+          "(",
+          ")",
+          "else"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_in_switch_while",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_many_conditions",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_j_i_then_next",
+    "errors": "3 j\n4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_keyword_prefix",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "ELIFTK elif\nIDENFR elifx\nIDENFR Elif\nIDENFR _elif\n"
+  },
+  {
+    "name": "stress_chain",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "token_counts": {
+      "ELIFTK": 60
+    }
+  }
+]

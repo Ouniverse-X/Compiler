@@ -1,0 +1,1 @@
+int g(int x,int y){return x+y;}int f(int a[],char c){return g(a[0],(int)c);}int main(){int a[2]={1,2};f(a,'x');return 0;}

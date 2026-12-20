@@ -1,0 +1,6 @@
+POW **
+MULT *
+POW **
+MULT *
+MULT *
+MULT *

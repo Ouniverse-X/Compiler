@@ -1,0 +1,1 @@
+int main(){int i,j,k;for(i=0,j=1,k=2;i<j||j<k;i=i+1,j=j+1,k=k-1);return 0;}

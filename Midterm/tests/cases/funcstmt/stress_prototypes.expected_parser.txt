@@ -1,0 +1,1119 @@
+INTTK int
+<FuncType>
+IDENFR f0
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f1
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f2
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f3
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f4
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f5
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f6
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f7
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f8
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f9
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f10
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f11
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f12
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f13
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f14
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f15
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f16
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f17
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f18
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f19
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f20
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f21
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f22
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f23
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f24
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f25
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f26
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f27
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f28
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f29
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f30
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f31
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f32
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f33
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f34
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f35
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f36
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f37
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f38
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f39
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f40
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f41
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f42
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f43
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f44
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f45
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f46
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f47
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f48
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f49
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f50
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f51
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f52
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f53
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f54
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f55
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f56
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f57
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f58
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f59
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f60
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f61
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f62
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f63
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f64
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f65
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f66
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f67
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f68
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f69
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f70
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f71
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f72
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f73
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f74
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f75
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f76
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f77
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f78
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f79
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f80
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f81
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f82
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f83
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f84
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f85
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f86
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f87
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f88
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f89
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f90
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f91
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f92
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f93
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f94
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f95
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f96
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f97
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f98
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+<FuncType>
+IDENFR f99
+LPARENT (
+INTTK int
+IDENFR x
+<FuncFParam>
+<FuncFParams>
+RPARENT )
+SEMICN ;
+<FuncStmt>
+INTTK int
+MAINTK main
+LPARENT (
+RPARENT )
+LBRACE {
+RETURNTK return
+INTCON 0
+<Number>
+<PrimaryExp>
+<UnaryExp>
+<MulExp>
+<AddExp>
+<Exp>
+SEMICN ;
+<Stmt>
+RBRACE }
+<Block>
+<MainFuncDef>
+<CompUnit>

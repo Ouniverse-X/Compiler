@@ -1,0 +1,189 @@
+[
+  {
+    "name": "ordinary",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "if_while",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "switch_array_cast",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "missing_i",
+    "errors": "1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "missing_j",
+    "errors": "1 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "missing_k",
+    "errors": "1 k\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "lexical_a",
+    "errors": "1 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "prototype_colon",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": true,
+    "exact_output": false
+  },
+  {
+    "name": "strong_recovery_sequence",
+    "errors": "2 k\n3 k\n3 i\n4 a\n4 j\n6 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "Stmt": 4,
+      "MainFuncDef": 1,
+      "CompUnit": 1
+    },
+    "exact_output": false
+  },
+  {
+    "name": "strong_crlf_comments",
+    "errors": "4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "strong_eof_without_newline",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "strong_strings_comments",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "strong_function_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "strong_missing_double_rparen",
+    "errors": "2 j\n2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "strong_recovery_after_comment",
+    "errors": "2 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "exact_output": false
+  },
+  {
+    "name": "lex_comment_boundaries",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n",
+    "exact_output": false
+  },
+  {
+    "name": "lex_crlf_error_lines",
+    "errors": "4 a\n4 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n",
+    "exact_output": false
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "exact_output": false
+  },
+  {
+    "name": "stress_many_statements",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "Stmt": 181
+    },
+    "exact_output": false
+  }
+]

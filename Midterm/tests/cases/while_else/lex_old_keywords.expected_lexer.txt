@@ -1,0 +1,4 @@
+WHILETK while
+IDENFR whilex
+ELSETK else
+IDENFR else1

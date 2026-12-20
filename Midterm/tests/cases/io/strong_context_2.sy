@@ -1,0 +1,1 @@
+int main(){int x;if(1)cin>>x;else cout<<x;while(x<3){cout<<x;x=x+1;}return 0;}

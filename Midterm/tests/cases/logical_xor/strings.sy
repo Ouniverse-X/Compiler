@@ -1,0 +1,4 @@
+int main(){
+printf("^^");int xorname=0;
+return 0;
+}

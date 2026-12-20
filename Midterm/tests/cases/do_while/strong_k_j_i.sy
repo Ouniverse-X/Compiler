@@ -1,0 +1,4 @@
+int main(){
+int a[2];
+do a[0=1;while(a[0]
+return 0;}

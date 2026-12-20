@@ -1,0 +1,1 @@
+int main(){int x=6**6%5;return 0;}

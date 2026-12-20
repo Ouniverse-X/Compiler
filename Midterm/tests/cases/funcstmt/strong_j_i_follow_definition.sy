@@ -1,0 +1,3 @@
+int f(int x
+void g(){}
+int main(){return 0;}

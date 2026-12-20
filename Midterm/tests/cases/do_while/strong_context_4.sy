@@ -1,0 +1,1 @@
+int main(){do printf("hi");while(1||0&&1);return 0;}

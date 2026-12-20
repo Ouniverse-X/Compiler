@@ -1,0 +1,1 @@
+int main(){int cinx=0;cin>>cinx;return 0;}

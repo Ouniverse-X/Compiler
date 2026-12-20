@@ -1,0 +1,5 @@
+int f(int a[],char c){return a[0];}
+int main(){
+int a[2]={1,2};char c='a';a[0]=f(a,c);if(a[0]<=2&&a[1]!=0);else;while(0);
+return 0;
+}

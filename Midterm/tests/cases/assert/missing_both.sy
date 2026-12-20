@@ -1,0 +1,4 @@
+int main(){
+assert(1,"bad"
+return 0;
+}

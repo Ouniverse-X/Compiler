@@ -1,0 +1,4 @@
+int main(){
+int a=1;assert(a>0&&a<3||a==0,"range");
+return 0;
+}

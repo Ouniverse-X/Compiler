@@ -1,0 +1,234 @@
+[
+  {
+    "name": "strong_recovery_sequence",
+    "errors": "2 k\n3 k\n3 i\n4 a\n4 j\n6 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "Stmt": 4,
+      "MainFuncDef": 1,
+      "CompUnit": 1
+    }
+  },
+  {
+    "name": "strong_crlf_comments",
+    "errors": "4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_eof_without_newline",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_strings_comments",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_function_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_missing_double_rparen",
+    "errors": "2 j\n2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_after_comment",
+    "errors": "2 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_comment_boundaries",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_crlf_error_lines",
+    "errors": "4 a\n4 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress"
+  },
+  {
+    "name": "stress_many_statements",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "Stmt": 181
+    }
+  },
+  {
+    "name": "mixed_expression_00",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(1?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_01",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(2?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_02",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(3?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_03",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(4?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_04",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(5?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_05",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(6?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_06",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(7?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_07",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(8?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_08",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(9?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_09",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(10?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_10",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(11?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_expression_11",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(12?(2**(3**2)):4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "mixed_recovery",
+    "errors": "3 k\n3 j\n3 i\n4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  }
+]

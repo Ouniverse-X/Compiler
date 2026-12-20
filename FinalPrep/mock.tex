@@ -1,0 +1,67 @@
+\documentclass[UTF8,a4paper,zihao=-4,fontset=fandol]{ctexart}
+\usepackage[margin=18mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,array,tabularx,booktabs,enumitem,fancyhdr,xcolor,hyperref,etoolbox}
+\definecolor{ink}{HTML}{203B4A}
+\hypersetup{hidelinks,pdftitle={期末上机综合模拟}}
+\ctexset{section={numbering=false,format=\Large\bfseries\sffamily\color{ink},beforeskip=0pt,afterskip=7pt},subsection={numbering=false,format=\normalsize\bfseries\sffamily,beforeskip=6pt,afterskip=2pt}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 北航编译技术 \quad 2026 期末上机备考}
+\fancyhead[R]{\small Java / MIPS}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\setlist{topsep=3pt,itemsep=2pt,leftmargin=2em}
+\AtBeginEnvironment{tabularx}{\small}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\tick}{\item[$\square$]}
+\newcommand{\page}[1]{\clearpage\section{#1}}
+\linespread{.94}
+\raggedbottom
+\begin{document}
+\section{综合模拟卷：后测循环与差的平方}
+\textbf{自主命题 · 120 分钟 · Java 17 / MIPS}\hfill 姓名\enspace\underline{\hspace{25mm}}
+
+使用原有编译器完成以下两项扩展。原文法的合法程序和报错规则保持有效。正确程序应在开、关优化两种模式下产生相同的运行结果。错误程序按原格式输出诊断。除下文涉及的错误外，保证输入符合文法。整数计算保证不溢出。
+
+\subsection{一、后测循环}
+\begin{verbatim}
+Stmt -> 'repeat' Stmt 'until' '(' Cond ')' ';'
+\end{verbatim}
+新增关键字 \code{repeat}、\code{until}，类别码分别为 \code{REPEATTK}、\code{UNTILTK}。\code{repeat2} 仍是普通标识符。
+\begin{enumerate}
+\item 先执行一次循环体，再按原有短路规则求条件。条件非零则退出，否则重新执行循环体。循环体可以是任意语句。
+\item \code{continue} 转到最近一层循环的条件判断。\code{break} 退出最近的循环或 \code{switch}，若退出本循环则不再计算其条件。
+\item 循环本身不引入作用域。循环体内语句块的局部变量在块外不可见。条件的类型要求同 \code{while}。
+\item 缺右括号报 j，缺末尾分号报 i，均定位在前一记号所在行。未定义名字报 c，非法跳转报 m。
+\end{enumerate}
+
+\subsection{二、二元运算符 @}
+\begin{verbatim}
+MulExp  -> DistExp | MulExp ('*' | '/' | '%') DistExp
+DistExp -> UnaryExp | UnaryExp '@' DistExp
+\end{verbatim}
+\code{@} 的类别码为 \code{DISTTK}。定义 $a\mathbin{@}b=(a-b)^2$。它右结合，优先级低于一元运算、高于乘除取模。按源码从左到右求各操作数的值，每个操作数只求值一次。允许用于常量表达式、数组长度、初值和普通表达式。
+
+两侧都必须为 \code{int}，结果为 \code{int}。类型不符在 \code{@} 所在行报 e。操作数已因未定义而出错时，保留原诊断，不追加 e。
+
+\subsection{三、综合样例}
+\begin{verbatim}
+const int n = 4 @ 2;
+int main() {
+    int i = 0, s = 0;
+    repeat {
+        i = i + 1;
+        if (i == 2) continue;
+        s = s + i @ 1;
+    } until (i >= n);
+    printf("%d %d\n", s, 5 @ 3 @ 2);
+    return 0;
+}
+\end{verbatim}
+期望输出为 \code{13 16}。另请自行测试第一次判断即退出、嵌套循环、带副作用的操作数和错误恢复。
+
+\subsection{四、实现问答}
+请指着自己的源码说明，如何保证 \code{continue} 不会跳过条件？右结合和从左到右求值如何同时满足？开关优化各运行一次时，在哪一步选择 IR 和后端？
+\end{document}

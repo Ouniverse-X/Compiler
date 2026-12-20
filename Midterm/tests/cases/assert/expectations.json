@@ -1,0 +1,112 @@
+[
+  {
+    "name": "old_syntax",
+    "errors": ""
+  },
+  {
+    "name": "lex_comments",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_error_lines",
+    "errors": "3 a\n3 a\n",
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "old_missing_bracket",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "tier": "stress"
+  },
+  {
+    "name": "basic",
+    "errors": "",
+    "token_counts": {
+      "ASSERTTK": 2
+    }
+  },
+  {
+    "name": "condition",
+    "errors": ""
+  },
+  {
+    "name": "nested_body",
+    "errors": ""
+  },
+  {
+    "name": "array_call",
+    "errors": ""
+  },
+  {
+    "name": "message_tokens",
+    "errors": ""
+  },
+  {
+    "name": "keyword_prefix",
+    "errors": ""
+  },
+  {
+    "name": "lex_keyword",
+    "errors": "",
+    "stage": "lexer",
+    "lexer": "ASSERTTK assert\nIDENFR assertx\nIDENFR _assert\nIDENFR ASSERT\nIDENFR assert1\n"
+  },
+  {
+    "name": "missing_paren_no_message",
+    "errors": "2 j\n"
+  },
+  {
+    "name": "missing_paren_message",
+    "errors": "2 j\n"
+  },
+  {
+    "name": "missing_semicolon",
+    "errors": "2 i\n"
+  },
+  {
+    "name": "missing_both",
+    "errors": "2 j\n2 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ]
+  },
+  {
+    "name": "missing_index",
+    "errors": "3 k\n"
+  },
+  {
+    "name": "continuous_recovery",
+    "errors": "3 k\n3 j\n3 i\n",
+    "token_counts": {
+      "ASSERTTK": 2
+    },
+    "contains": [
+      "RETURNTK return\n"
+    ]
+  },
+  {
+    "name": "crlf_line",
+    "errors": "3 j\n3 i\n"
+  },
+  {
+    "name": "eof_no_newline",
+    "errors": ""
+  },
+  {
+    "name": "stress_asserts",
+    "errors": "",
+    "tier": "stress",
+    "token_counts": {
+      "ASSERTTK": 150
+    },
+    "counts": {
+      "Stmt": 151
+    }
+  }
+]

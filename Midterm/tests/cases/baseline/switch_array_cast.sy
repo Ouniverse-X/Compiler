@@ -1,0 +1,1 @@
+int main(){int a[2]={1,2};switch(a[0]){case 1:a[1]=(int)'a';break;default:;}return 0;}

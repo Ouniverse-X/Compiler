@@ -1,0 +1,252 @@
+[
+  {
+    "id": "baseline-five_args",
+    "suite": "baseline",
+    "source": "int score(int a, int b, int c, int d, int e) {\n    return a + 2*b + 3*c + 4*d + 5*e;\n}\nint main() {\n    int left = get_int();\n    int right = get_int();\n    printf(\"%d\\n\", score(left, 2, 3, 4, right));\n    return 0;\n}\n",
+    "expected": "91\n",
+    "stdin": "7\n11\n"
+  },
+  {
+    "id": "baseline-short_circuit",
+    "suite": "baseline",
+    "source": "int calls;\nint hit(int value) {\n    calls = calls + 1;\n    return value;\n}\nint main() {\n    int sum = 0;\n    if (0 && hit(5)) { sum = 90; }\n    if (1 || hit(7)) { sum = sum + 2; }\n    if (1 && hit(9)) { sum = sum + 10; }\n    printf(\"%d %d\\n\", sum, calls);\n    return 0;\n}\n",
+    "expected": "12 1\n"
+  },
+  {
+    "id": "baseline-recover",
+    "suite": "baseline",
+    "source": "const int locked = 3;\nint main() {\n    int x = 0\n    locked = 4;\n    return 0;\n}\n",
+    "expected": "3 i\n4 h\n",
+    "diagnostic": true
+  },
+  {
+    "id": "baseline-cycles",
+    "suite": "baseline",
+    "source": "int main() {\n    int n = get_int();\n    int sum = 0;\n    int i = 0;\n    while (i < n) {\n        sum = sum + i * 3;\n        i = i + 1;\n    }\n    printf(\"%d\\n\", sum);\n    return 0;\n}\n",
+    "expected": "374250\n",
+    "stdin": "500\n"
+  },
+  {
+    "id": "a-cin_array",
+    "suite": "a",
+    "source": "int visits;\nint next_index() {\n    visits = visits + 1;\n    return get_int();\n}\nint main() {\n    int x = 0;\n    int arr[2] = {0, 0};\n    cin >> x;\n    cin >> arr[next_index()];\n    printf(\"%d %d %d\\n\", x, arr[1], visits);\n    return 0;\n}\n",
+    "expected": "7 -4 1\n",
+    "stdin": "7\n1\n-4\n",
+    "oracle": "int visits;\nint next_index() {\n    visits = visits + 1;\n    return get_int();\n}\nint main() {\n    int x = 0;\n    int arr[2] = {0, 0};\n    x = get_int();\n    arr[next_index()] = get_int();\n    printf(\"%d %d %d\\n\", x, arr[1], visits);\n    return 0;\n}\n"
+  },
+  {
+    "id": "a-range_rules",
+    "suite": "a",
+    "source": "const int width = 1 -> 2;\nint main() {\n    int arr[width] = {3, 4, 5};\n    int left = get_int();\n    int right = get_int();\n    printf(\"%d %d %d %d %d\\n\",\n           left -> right, 1 -> 3 -> 7, 1 + 2 -> 4 * 2, 7 -> 7, arr[2]);\n    return 0;\n}\n",
+    "expected": "-10 13 19 7 5\n",
+    "stdin": "-4\n0\n",
+    "oracle": "const int width = 1 + 2;\nint span(int left, int right) {\n    return (left + right) * (right - left + 1) / 2;\n}\nint main() {\n    int arr[width] = {3, 4, 5};\n    int left = get_int();\n    int right = get_int();\n    printf(\"%d %d %d %d %d\\n\",\n           span(left, right), span(span(1, 3), 7), 1 + span(2, 4) * 2, span(7, 7), arr[2]);\n    return 0;\n}\n"
+  },
+  {
+    "id": "a-once",
+    "suite": "a",
+    "source": "int calls;\nint tick(int v) {\n    calls = calls + 1;\n    return v;\n}\nint main() {\n    int result = tick(2) -> tick(5);\n    printf(\"%d %d\\n\", result, calls);\n    return 0;\n}\n",
+    "expected": "14 2\n",
+    "oracle": "int calls;\nint tick(int v) {\n    calls = calls + 1;\n    return v;\n}\nint main() {\n    int left = tick(2);\n    int right = tick(5);\n    int result = (left + right) * (right - left + 1) / 2;\n    printf(\"%d %d\\n\", result, calls);\n    return 0;\n}\n"
+  },
+  {
+    "id": "a-cycles",
+    "suite": "a",
+    "source": "int main() {\n    int n = get_int();\n    int i = 0, total = 0;\n    while (i < n) {\n        total = total + ((i + 1) -> (i + 31));\n        i = i + 1;\n    }\n    printf(\"%d\\n\", total);\n    return 0;\n}\n",
+    "expected": "203050\n",
+    "stdin": "100\n",
+    "oracle": "int main() {\n    int n = get_int();\n    int i = 0, total = 0;\n    while (i < n) {\n        int left = i + 1;\n        int right = i + 31;\n        total = total + (left + right) * (right - left + 1) / 2;\n        i = i + 1;\n    }\n    printf(\"%d\\n\", total);\n    return 0;\n}\n"
+  },
+  {
+    "id": "a-cin_errors",
+    "suite": "a",
+    "source": "const int locked = 7;\nint main() {\n    int x;\n    cin >> x\n    cin >> locked;\n    cin >> absent;\n    return 0;\n}\n",
+    "expected": "4 i\n5 h\n6 c\n",
+    "diagnostic": true
+  },
+  {
+    "id": "a-wrong_types",
+    "suite": "a",
+    "source": "int main() {\n    char ch = 'a';\n    cin >> ch;\n    int v = 1 -> ch;\n    return 0;\n}\n",
+    "expected": "3 e\n4 e\n",
+    "diagnostic": true
+  },
+  {
+    "id": "b-if_scope_0",
+    "suite": "b",
+    "source": "int visits;\nint pull() {\n    visits = visits + 1;\n    return get_int();\n}\nint main() {\n    int x = 99;\n    if (int x = pull()) { printf(\"T %d\\n\", x); }\n    else { printf(\"F %d\\n\", x); }\n    printf(\"%d %d\\n\", x, visits);\n    return 0;\n}\n",
+    "expected": "F 0\n99 1\n",
+    "stdin": "0\n",
+    "oracle": "int visits;\nint pull() {\n    visits = visits + 1;\n    return get_int();\n}\nint main() {\n    int x = 99;\n    {\n        int x = pull();\n        if (x) { printf(\"T %d\\n\", x); }\n        else { printf(\"F %d\\n\", x); }\n    }\n    printf(\"%d %d\\n\", x, visits);\n    return 0;\n}\n"
+  },
+  {
+    "id": "b-if_scope_4",
+    "suite": "b",
+    "source": "int visits;\nint pull() {\n    visits = visits + 1;\n    return get_int();\n}\nint main() {\n    int x = 99;\n    if (int x = pull()) { printf(\"T %d\\n\", x); }\n    else { printf(\"F %d\\n\", x); }\n    printf(\"%d %d\\n\", x, visits);\n    return 0;\n}\n",
+    "expected": "T 4\n99 1\n",
+    "stdin": "4\n",
+    "oracle": "int visits;\nint pull() {\n    visits = visits + 1;\n    return get_int();\n}\nint main() {\n    int x = 99;\n    {\n        int x = pull();\n        if (x) { printf(\"T %d\\n\", x); }\n        else { printf(\"F %d\\n\", x); }\n    }\n    printf(\"%d %d\\n\", x, visits);\n    return 0;\n}\n"
+  },
+  {
+    "id": "b-pure_increment",
+    "suite": "b",
+    "source": "const int length = ++ 2;\nint visits;\nint tick() {\n    visits = visits + 1;\n    return 7;\n}\nint bump(int x) {\n    return ++ ++x;\n}\nint main() {\n    int a[length] = {1, 2, 9};\n    int x = 4;\n    ++tick();\n    printf(\"%d %d %d %d %d\\n\", ++x, x, a[2], bump(x), visits);\n    return 0;\n}\n",
+    "expected": "5 4 9 6 1\n",
+    "oracle": "const int length = 2 + 1;\nint visits;\nint tick() {\n    visits = visits + 1;\n    return 7;\n}\nint bump(int x) {\n    return (x + 1) + 1;\n}\nint main() {\n    int a[length] = {1, 2, 9};\n    int x = 4;\n    tick() + 1;\n    printf(\"%d %d %d %d %d\\n\", x + 1, x, a[2], bump(x), visits);\n    return 0;\n}\n"
+  },
+  {
+    "id": "b-scope_error",
+    "suite": "b",
+    "source": "int main() {\n    if (int x = 1) { x = 2; }\n    x = 3;\n    return 0;\n}\n",
+    "expected": "3 c\n",
+    "diagnostic": true
+  },
+  {
+    "id": "b-missing_rparen",
+    "suite": "b",
+    "source": "int main() {\n    if (int x = 1 { x = 2; }\n    return 0;\n}\n",
+    "expected": "2 j\n",
+    "diagnostic": true
+  },
+  {
+    "id": "b-wrong_type",
+    "suite": "b",
+    "source": "int main() {\n    char ch = 'a';\n    int x = ++ch;\n    return 0;\n}\n",
+    "expected": "3 e\n",
+    "diagnostic": true
+  },
+  {
+    "id": "mock-once",
+    "suite": "mock",
+    "source": "int main() {\nint repeat2=0; repeat repeat2=repeat2+1; until(1); printf(\"%d\",repeat2);\nreturn 0;\n}//end",
+    "expected": "1",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-continue",
+    "suite": "mock",
+    "source": "int main() {\nint i=0,s=0; repeat {i=i+1;if(i==3)continue;s=s+i;} until(i>=3); printf(\"%d %d\",i,s);\nreturn 0;\n}",
+    "expected": "3 3",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-nested",
+    "suite": "mock",
+    "source": "int main() {\nint i=0,s=0; while(i<3){i=i+1;repeat {s=s+i;break;} until(0);} printf(\"%d\",s);\nreturn 0;\n}",
+    "expected": "6",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-short",
+    "suite": "mock",
+    "source": "int n; int hit(){n=n+1;return 1;}\nint main() {\nint i=0;repeat {i=i+1;} until(i==2 || (0+0) && hit());printf(\"%d %d\",i,n);\nreturn 0;\n}",
+    "expected": "2 0",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-break",
+    "suite": "mock",
+    "source": "int n; int hit(){n=n+1;return 1;}\nint main() {\nrepeat break; until(hit());printf(\"%d\",n);\nreturn 0;\n}",
+    "expected": "0",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-assoc",
+    "suite": "mock",
+    "source": "int main() {\nprintf(\"%d %d %d %d\",5@3@2,2*5@3,-2@1,3@3+4);\nreturn 0;\n}",
+    "expected": "16 8 9 4",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-constant",
+    "suite": "mock",
+    "source": "const int size=4@2; int a[size]={1,2,3,4}; int v=2@5;\nint main() {\nprintf(\"%d %d\",a[3],v);\nreturn 0;\n}",
+    "expected": "4 9",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-order",
+    "suite": "mock",
+    "source": "int n; int f(int x){n=n*10+x;return x;}\nint main() {\nint v=f(5)@f(3)@f(2);printf(\"%d %d\",v,n);\nreturn 0;\n}",
+    "expected": "16 532",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-char",
+    "suite": "mock",
+    "source": "int main() {\nchar x='a';printf(\"%c\",x);\nreturn 0;\n}",
+    "expected": "a",
+    "stdin": "",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-cycles",
+    "suite": "mock",
+    "source": "int main() {\nint i=0,n=get_int(),s=0;repeat {s=s+i@3;i=i+1;} until(i>=n); printf(\"%d\",s);\nreturn 0;\n}",
+    "expected": "40797750",
+    "stdin": "500\n",
+    "diagnostic": false
+  },
+  {
+    "id": "mock-recover",
+    "suite": "mock",
+    "source": "int main() {\nrepeat ; until(1\n;\nrepeat ; until(1)\nbreak;\nreturn 0;\n}",
+    "expected": "2 j\n4 i\n5 m\n",
+    "stdin": "",
+    "diagnostic": true
+  },
+  {
+    "id": "mock-scope",
+    "suite": "mock",
+    "source": "int main() {\nrepeat {int x=1;} until(x);\nreturn 0;\n}",
+    "expected": "2 c\n",
+    "stdin": "",
+    "diagnostic": true
+  },
+  {
+    "id": "mock-types",
+    "suite": "mock",
+    "source": "int main() {\nchar x='a';\nint a=x@x;\nint b=1@x;\nreturn 0;\n}",
+    "expected": "3 e\n4 e\n",
+    "stdin": "",
+    "diagnostic": true
+  },
+  {
+    "id": "mock-cascade",
+    "suite": "mock",
+    "source": "int main() {\nint a=missing@2;\nreturn 0;\n}",
+    "expected": "2 c\n",
+    "stdin": "",
+    "diagnostic": true
+  },
+  {
+    "id": "mock-depth",
+    "suite": "mock",
+    "source": "int main() {\nrepeat continue; until(1);\ncontinue;\nreturn 0;\n}",
+    "expected": "3 m\n",
+    "stdin": "",
+    "diagnostic": true
+  },
+  {
+    "id": "mock-index",
+    "suite": "mock",
+    "source": "int main() {\nint a[2];\nrepeat a[0=2; until(1);\nreturn 0;\n}",
+    "expected": "3 k\n",
+    "stdin": "",
+    "diagnostic": true
+  },
+  {
+    "id": "mock-sample",
+    "suite": "mock",
+    "source": "const int n = 4 @ 2;\nint main() {\n    int i = 0, s = 0;\n    repeat {\n        i = i + 1;\n        if (i == 2) continue;\n        s = s + i @ 1;\n    } until (i >= n);\n    printf(\"%d %d\\n\", s, 5 @ 3 @ 2);\n    return 0;\n}",
+    "expected": "13 16\n"
+  }
+]

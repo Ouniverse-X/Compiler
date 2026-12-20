@@ -1,0 +1,468 @@
+[
+  {
+    "name": "associativity",
+    "errors": "",
+    "contains": [
+      "POW **\n"
+    ],
+    "absent": [],
+    "shape": [
+      "((2**3)**2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "precedence",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((2*3)**4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "old_ops",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((1+(2*3))-((4/2)%2))"
+    ],
+    "reject": false
+  },
+  {
+    "name": "unary",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_j",
+    "errors": "1 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_i",
+    "errors": "1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "comments",
+    "errors": "",
+    "contains": [
+      "POW **\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_sequence",
+    "errors": "2 k\n3 k\n3 i\n4 a\n4 j\n6 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "Stmt": 4,
+      "MainFuncDef": 1,
+      "CompUnit": 1
+    }
+  },
+  {
+    "name": "strong_crlf_comments",
+    "errors": "4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_eof_without_newline",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_strings_comments",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_function_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_missing_double_rparen",
+    "errors": "2 j\n2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_after_comment",
+    "errors": "2 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_comment_boundaries",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_crlf_error_lines",
+    "errors": "4 a\n4 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress"
+  },
+  {
+    "name": "stress_many_statements",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "Stmt": 181
+    }
+  },
+  {
+    "name": "lex_longest_match",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "POW **\nMULT *\nPOW **\nMULT *\nMULT *\nMULT *\n"
+  },
+  {
+    "name": "lex_split_by_comment",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "MULT *\nMULT *\nPOW **\n"
+  },
+  {
+    "name": "generated_ops_00",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((((((((7**1)*7)*7)*6)**4)**8)*7)*7)%1)%4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_01",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((3**3)%2)/1)%2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_02",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((9**6)/5)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_03",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((5**8)**2)*2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_04",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((((((7**4)/1)%3)%6)%9)/5)*1)%2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_05",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((((2**9)/6)*2)*9)**4)/5)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_06",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((3**3)/9)%8)**9)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_07",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((((8**9)/6)%8)%1)/3)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_08",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((((((8**2)/5)%8)%6)*3)/4)/6)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_09",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((5**1)*9)*2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_10",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((((((9**6)%7)*6)**9)/5)**6)%6)/2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_11",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((6**7)*2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_12",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((2**1)%3)**9)**3)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_13",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((1**5)**7)**4)/1)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_14",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((8**8)**4)%6)*2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_15",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((((((((4**7)*6)%7)*2)/3)*5)**7)%6)%9)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_16",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((((((((2**4)%9)*9)**4)%9)*9)**9)%1)%2)*7)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_17",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((((7**4)/5)%5)**2)%9)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_18",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((((((((7**3)/5)%7)**2)**2)*5)**2)%3)%6)**1)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_19",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((((((((((3**5)**1)%4)**3)%1)**9)*3)*2)/9)%2)%1)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_20",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((((7**8)%8)**3)/4)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_21",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((((((((((7**5)**9)/8)*4)**3)/9)**6)*2)**8)*2)/2)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_22",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "(((2**5)/5)*1)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "generated_ops_23",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [
+      "((8**3)%8)"
+    ],
+    "reject": false
+  },
+  {
+    "name": "strong_in_subscript",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_k_j_i",
+    "errors": "3 k\n3 j\n3 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "stress_operator_chain",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "token_counts": {
+      "POW": 799
+    }
+  }
+]

@@ -1,0 +1,5 @@
+CINTK cin
+IDENFR cinx
+COUTTK cout
+IDENFR coutx
+IDENFR Cin

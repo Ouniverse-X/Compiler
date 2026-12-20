@@ -1,0 +1,4 @@
+int main(){
+assert(1,/*a
+b*/"x"
+return 0;}

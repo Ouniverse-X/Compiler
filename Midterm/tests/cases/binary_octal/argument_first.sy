@@ -1,0 +1,5 @@
+int f(int x){return x;}
+int main(){
+f(0b1);f(0O7+1);
+return 0;
+}

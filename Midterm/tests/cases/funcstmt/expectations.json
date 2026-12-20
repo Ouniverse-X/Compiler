@@ -1,0 +1,468 @@
+[
+  {
+    "name": "empty",
+    "errors": "",
+    "contains": [
+      "SEMICN ;\n<FuncStmt>\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "params",
+    "errors": "",
+    "contains": [
+      "<FuncStmt>\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "mixed",
+    "errors": "",
+    "contains": [
+      "<FuncStmt>\n",
+      "<FuncDef>\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_i",
+    "errors": "1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_j",
+    "errors": "1 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_param_j",
+    "errors": "1 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "missing_k",
+    "errors": "1 k\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "both_ij",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": true
+  },
+  {
+    "name": "missing_ij_params",
+    "errors": "1 j\n1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "main_not_declaration",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": true
+  },
+  {
+    "name": "strong_recovery_sequence",
+    "errors": "2 k\n3 k\n3 i\n4 a\n4 j\n6 i\n",
+    "contains": [
+      "RETURNTK return\n"
+    ],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "Stmt": 4,
+      "MainFuncDef": 1,
+      "CompUnit": 1
+    }
+  },
+  {
+    "name": "strong_crlf_comments",
+    "errors": "4 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_eof_without_newline",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_strings_comments",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_function_calls",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_missing_double_rparen",
+    "errors": "2 j\n2 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_recovery_after_comment",
+    "errors": "2 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_comment_boundaries",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "IDENFR a\nPLUS +\nINTCON 1\nMINU -\nINTCON 2\n"
+  },
+  {
+    "name": "lex_crlf_error_lines",
+    "errors": "4 a\n4 a\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "AND &\nOR |\nAND &&\nOR ||\n"
+  },
+  {
+    "name": "stress_long_add",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress"
+  },
+  {
+    "name": "stress_many_statements",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "Stmt": 181
+    }
+  },
+  {
+    "name": "strong_header_int_0",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_int_5",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_int_23",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_char_0",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_char_5",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_char_23",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_void_0",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_void_5",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_header_void_23",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 1,
+      "MainFuncDef": 1
+    },
+    "node_checks": [
+      {
+        "kind": "FuncStmt",
+        "tokens": [
+          "f",
+          "(",
+          ")",
+          ";"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "strong_interleaved",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 2
+    }
+  },
+  {
+    "name": "strong_two_brackets",
+    "errors": "1 k\n1 k\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "strong_j_after_comment",
+    "errors": "1 j\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "stress_prototypes",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "tier": "stress",
+    "counts": {
+      "FuncStmt": 100
+    }
+  },
+  {
+    "name": "strong_missing_i_between",
+    "errors": "1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "counts": {
+      "FuncStmt": 2
+    }
+  },
+  {
+    "name": "strong_j_i_follow_definition",
+    "errors": "1 j\n1 i\n",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false
+  },
+  {
+    "name": "lex_declaration_symbols",
+    "errors": "",
+    "contains": [],
+    "absent": [],
+    "shape": [],
+    "reject": false,
+    "stage": "lexer",
+    "lexer": "VOIDTK void\nIDENFR f\nLPARENT (\nINTTK int\nIDENFR a\nLBRACK [\nRBRACK ]\nRPARENT )\nSEMICN ;\n"
+  }
+]

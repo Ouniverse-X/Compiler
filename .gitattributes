@@ -1,0 +1,4 @@
+# Exact bytes matter for CRLF and EOF lexer cases.
+Midterm/tests/cases/** -text
+ExamPrep/baseline_samples/** -text
+*.pdf binary

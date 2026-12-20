@@ -1,0 +1,9 @@
+int main(){
+int i;
+for /* a */ (
+i=0;
+i<2;
+i=i+1
+)
+;
+return 0;}

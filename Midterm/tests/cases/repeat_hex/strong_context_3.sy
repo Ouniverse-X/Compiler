@@ -1,0 +1,1 @@
+int main(){int a[0X2]={0x1,0Xf};a[0x0]=0XA;return 0;}

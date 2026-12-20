@@ -1,0 +1,1 @@
+int main(){if(1);elif(2)if(3);elif(4);else;return 0;}

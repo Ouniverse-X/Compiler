@@ -1,0 +1,1 @@
+int main(){int i;for(;;)for(i=0;i<1;i=i+1)break;return 0;}

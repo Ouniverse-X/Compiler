@@ -1,0 +1,1 @@
+int main(){int x=0;if(x)x++;else x--;while(x<3)x+=1;return 0;}
