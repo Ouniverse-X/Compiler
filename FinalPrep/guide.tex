@@ -1,0 +1,307 @@
+\documentclass[UTF8,a4paper,zihao=-4,fontset=fandol]{ctexart}
+\usepackage[margin=18mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,array,tabularx,booktabs,enumitem,fancyhdr,xcolor,hyperref,etoolbox}
+\definecolor{ink}{HTML}{203B4A}
+\hypersetup{hidelinks,pdftitle={北航编译技术期末上机备考}}
+\ctexset{section={numbering=false,format=\Large\bfseries\sffamily\color{ink},beforeskip=0pt,afterskip=7pt},subsection={numbering=false,format=\normalsize\bfseries\sffamily,beforeskip=6pt,afterskip=2pt}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 北航编译技术 \quad 2026 期末上机备考}
+\fancyhead[R]{\small Java / MIPS}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\setlist{topsep=3pt,itemsep=2pt,leftmargin=2em}
+\AtBeginEnvironment{tabularx}{\small}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\tick}{\item[$\square$]}
+\newcommand{\page}[1]{\clearpage\section{#1}}
+\linespread{.94}
+\raggedbottom
+
+\begin{document}
+{\huge\bfseries\sffamily\color{ink} 编译技术期末上机备考\par}
+{\large SysY 文法扩展与自测 \quad Java / MIPS\par}
+\vspace{2mm}
+
+\section{考前检查与 120 分钟安排}
+从自己的源码副本开始，记录编译命令、运行目录和默认优化选项。各校考核安排请以当期通知为准。
+
+\subsection{准备工作}
+\begin{itemize}
+\tick 在空目录编译一次，避免依赖旧的 class 文件。
+\tick 测正常输入、错误输入和优化前后输出，记录一组可重复的结果。
+\tick 核对 JDK 和课程版 MARS 的位置。确认是否需要重定向标准输入。
+\end{itemize}
+
+\subsection{考场建议分配}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+用时 & 当场完成的事 \\\midrule
+0–10 分钟 & 阅读题目与提交项，确认扩展规则、数据范围、错误码、优先级、输出格式。下载并解压自己的基线。\\
+10–30 分钟 & 完成 Lexer、Parser、SemanticAnalyzer，试一条合法样例和一条指定错误。\\
+30–75 分钟 & 复用已有 IR 完成降级，先关闭优化跑通样例，再测边界、作用域、求值次数。\\
+75–100 分钟 & 开优化做差分，对新测试记录输出与周期。按要求导出四份中间代码、汇编文件。\\
+100–120 分钟 & 检查 ZIP、提交位置和文件名，处理评测错误并回答实现问题。\\
+\bottomrule
+\end{tabularx}
+
+\subsection{12 月 17–20 日短计划}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+17 日 & 回下载 judge 作业源码，跑第 2 页的命令。确认两种配置和错误输出。\\
+18 日 & 做模拟 A，跑新增语法、错误与周期用例。复盘常量位置是否漏改。\\
+19 日 & 做模拟 B，逐层跟踪作用域、求值顺序和跳转，手讲第五参数的传递。\\
+20 日 & 用空目录做一次 120 分钟断网式彩排。打印速查与练习用纸，确认账号和机房。\\
+\end{tabularx}
+
+\page{版本确认、命令与性能自测}
+\subsection{该用哪份源码}
+\begin{itemize}
+\item 代码生成二的 \code{codegen2\_submission.zip} 默认关闭优化。
+\item 竞速版默认开启优化。请检查自己的入口文件与配置。
+\end{itemize}
+请核对 judge 实际下载的版本。以下命令在解压后的工程根目录执行。
+
+\subsection{编译、诊断与四份文件}
+\begin{verbatim}
+java -version
+javac -version
+javac --release 17 -encoding UTF-8 -d out Compiler.java \
+    frontend/*.java ir/*.java backend/*.java
+java -Dcompiler.optimize=false -cp out Compiler
+java -Dcompiler.emitComparison=true -cp out Compiler
+\end{verbatim}
+\code{testfile.txt} 是待编译的 SysY 程序。正确程序生成 \code{mips.txt}。指定错误输出到 \code{error.txt}，同时清除旧的汇编和调试输出。\code{-Dcompiler.dumpIR=true} 额外写 \code{ir.txt}。比较开关输出 \code{ir\_before.txt}、\code{ir\_after.txt}、\code{mips\_before.txt}、\code{mips\_after.txt}，\code{mips.txt} 仍由 \code{compiler.optimize} 或该版本的默认值决定。VM 参数要写在类名之前。
+
+\subsection{运行课程版 MARS}
+以下为 Bash 写法，将变量 \code{MARS} 设为课程仿真器的实际路径。先确认汇编生成成功。 \code{input.txt} 是\textbf{程序运行时}的键盘输入，和编译器的 \code{testfile.txt} 分开。无输入时可使用空文件。
+\begin{verbatim}
+java -jar "$MARS" --no-copyright --messages-to-stderr \
+    --assemble-error-exit-code=1 --simulate-error-exit-code=2 \
+    --instruction-statistics=before.json \
+    mips_before.txt < input.txt > before.out
+java -jar "$MARS" --no-copyright --messages-to-stderr \
+    --assemble-error-exit-code=1 --simulate-error-exit-code=2 \
+    --instruction-statistics=after.json \
+    mips_after.txt < input.txt > after.out
+diff -u before.out after.out
+\end{verbatim}
+按课程版仿真器约定关闭延迟槽，不加 \code{--delayed-branching}。先对照期望输出，再比较两份 JSON 的 \code{finalCycles}。课下 MARS 统计按类别加权：除法 18，乘法 3，访存 2，分支和跳转各 1.5，其余指令 1。若考题另有统计口径，使用题面给出的规则。
+
+\textbf{一份本地实测。} 用竞速版 与课程的 \code{mars-2026-BUAA.jar}，在 500 次累加 $3i$ 的自编程序上，两版输出均为 \code{374250}，周期 $52121.5\to27.5$。这是本地训练样例，数值不能拿来推算考核成绩。
+
+\subsection{检查源码归档}
+如果题目仍要求源码 ZIP，可从工程根目录生成新包。用 \code{unzip -l submission.zip} 核对 \code{Compiler.java}、\code{config.json} 与源码包目录处在 ZIP 顶层，正式提交文件名以当场要求为准。
+\begin{verbatim}
+zip -r submission.zip Compiler.java config.json \
+    frontend ir backend -x '*.class'
+\end{verbatim}
+
+\page{公开记录与复习优先级}
+以下历史记录来自学生回忆、公开仓库和较早的教学案例。具体符号、保证条件、提交格式与评分办法以当场题面为准。
+
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\toprule
+年份 & 核对到的历史内容 & 从中练习的能力 \\\midrule
+2025 &
+两份回忆均提到输入语句 \code{cin >> LVal} 与同乘除模层的区间求和 \code{->}。一份写 $a<b$，另一份写 $a\le b$。其中一份还回忆了周期评测、优化前后文件和 MIPS 第五参数问答。[1][2] &
+从关键字和最长匹配改到赋值与函数调用。将求和降级为已有算术。考前同时测相等端点、运行时端点、缺分号和常量左值。\\[2pt]
+2024 &
+公开记录含纯一元 \code{++} 与在 \code{if} 条件内声明变量。前者产生加一后的值，原变量保持原值。后者的声明变量在两支可见，退出语句时作用域结束。[3] &
+查表达式入口集合、常量求值和字符规则。用已有局部声明加分支的 IR 实现，初始值只求一次。\\[2pt]
+2023 &
+一份公开记录提到允许在 \code{for} 的相关位置声明变量，以及把 \code{**} 加进乘除模层，计算 $(a+b)^b$。报告称右操作数为无符号整数。[4] &
+核对声明的生存范围、循环内外的可见性。测 $b=0,1$，并根据题面限制判断是否需要快速幂。你 2026 年的基线使用 \code{while}，直接练通用的声明作用域比照搬历史 \code{for} 更有价值。\\[2pt]
+2022 &
+一份回忆提到带声明的输入、乘除模层的 \code{bitand}、优化前后输出，以及解释数组初始化检查和分配临时及全局寄存器。[5] &
+练习按位与与逻辑短路的区别，看新增运算的常量折叠、复制传播和后端分发。问答练习要指到自己代码的具体函数。\\
+\bottomrule
+\end{tabularx}
+
+\subsection{今年已有的线索}
+2026 年期中回忆包含 \code{match}、\code{unless}。可复习由新语句起始符、表达式起始符引发的 FIRST 漏改，也可练习加新表达式结点后同步更新语义与 IR 的子表达式遍历。[6] 上述回忆只用于选练习。课程的公开教学案例明确涉及新增文法后的代码生成和性能评测，案例中的旧有竞速规则不能直接套到 2026 年。[7]
+
+\subsection{查阅来源}
+{\small
+[1] \href{https://jiangshiyi0822.github.io/2026/01/11/BUAA-Compiler-2025/}{étoile，2025 上机考试题目}。\quad
+[2] \href{https://lucky-sheltered-boy.github.io/2026/01/19/2025-\%E5\%8C\%97\%E8\%88\%AA\%E7\%BC\%96\%E8\%AF\%91\%E5\%8E\%9F\%E7\%90\%86\%E6\%9C\%9F\%E4\%B8\%AD\%E6\%9C\%9F\%E6\%9C\%AB\%E9\%A2\%98\%E7\%9B\%AE\%E5\%9B\%9E\%E9\%A1\%BE/}{Jiyuan Zhao，2025 期中期末题目回顾}。
+
+[3] \href{https://github.com/swkfk/BUAA_SysY_Compiler_2024}{swkfk，仓库根目录《2024 年编译期末上机题目及分析》}。\quad
+[4] \href{https://icode.best/i/514110396786710}{2023 期末上机题回忆转载}。
+
+[5] \href{https://github.com/sdjasj/BUAA-ComPiler-2022}{sdjasj，《编译实验上机期中期末试题》}。\quad
+[6] \href{https://michsong.com/posts/compiler/midtest/}{Michael Song，2026 期中回顾}；\href{https://samuflore.top/posts/6701fe23/}{SamuFlore，2026 期中记录}。
+
+[7] \href{https://www.educg.net/compiler/\%E5\%8C\%97\%E8\%88\%AA\%E7\%BC\%96\%E8\%AF\%91\%E6\%8A\%80\%E6\%9C\%AF\%E6\%A1\%88\%E4\%BE\%8B\%E8\%AF\%B4\%E6\%98\%8E\%E4\%B9\%A6.pdf}{北航编译技术教学案例说明书，第 5 节第八项}。
+}
+
+\page{自己的编译器改哪里}
+按方法名定位。前端与 IR 适用于两个本地版本，后端以竞速版为例。
+
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+位置 & 要检查的改动 \\\midrule
+\code{frontend/TokenType.java} & 新 Token 类别码听题面。把新关键字加入 \code{Lexer.KEYWORDS}，只匹配完整标识符，避免误伤 \code{cin2}。\\
+\code{frontend/Lexer.java} & 在 \code{scanSymbol()} 做长记号优先匹配。测试 \code{> >= >>}、\code{- ->}、\code{+ ++}，保持源位置。\\
+\code{frontend/Parser.java} & 新语句入口 \code{stmt()}，新二元运算加到题面指定的优先级方法。现有 \code{binary()} 左结合。新增一元运算查 \code{unaryExp()} 和 \code{startsExp()}，新结点放进表达式入口及遍历。\\
+\code{frontend/SemanticAnalyzer.java} & \code{statement()} 处理语句，\code{infer()} 定类型，\code{lvalue()} 绑定符号。新作用域用 \code{newScope(parent)} 并恢复 \code{current}。新表达式结点要加入 \code{isExpression()} 及依赖扫描。\\
+\code{ir/Lowering.java} & 主要看 \code{statement()}、\code{condition()}、\code{expressionNode()} 与 \code{constant()}。用已有 \code{ADDRESS/LOAD/STORE/CALL/BINARY} 或标签与跳转表示新结构。\code{Symbol} 到 \code{Slot} 的绑定决定地址，不能只凭原始变量名。\\
+\code{ir/Ir.java} & 字面运算映射集中在 \code{calculate()}、\code{unary()}，\code{Lowering.constant()} 与优化路径都可能调用。即使把运行时新运算拆成旧 IR，也要打通常量求值。\\
+\code{ir/Optimizer.java} & 查 \code{fold()}、\code{codegenAlternatives()}，及 \code{ConstantExecution} 的受支持运算。若新 IR 进入优化链，逐处核对是否能安全跳过、求值或保留。\\
+\code{backend/Mips.java} & 新 IR 若无法拆为已有指令，才需要扩展 \code{instruction()}、\code{binary()} 等分发。直接生成旧的 \code{CALL} / \code{STORE} 时，验证已有 ABI 与内存实现。\\
+\bottomrule
+\end{tabularx}
+
+\subsection{三个容易漏的路径}
+\begin{enumerate}
+\item \textbf{错误程序路径。} \code{expect()} 对缺 \code{;}、\code{)}、\code{]} 分别产生 \code{i/j/k}，使用前一 Token 的行号、合成缺失节点，不吃掉真正的后续 Token。语义层未定义为 \code{c}，常量写入为 \code{h}，类型不合题意时按题面的码处理。报错后走 \code{Compiler.main()} 的早返回。
+\item \textbf{两种求值路径。} \code{ConstExp}、全局初值、数组长度和局部运行时表达式都要试。操作数含调用、数组下标或输入时，只有按题意求值一次才正确。不能在改写时复制带副作用的 AST。
+\item \textbf{优化版本的同义性。} 关优化正确而开优化错误时，先用同一输入确认差异，再比生成的 IR 与汇编。检查别名、跨调用活跃值以及优化器隐含的运算范围。需要临时关闭某处优化时，限定受影响的规则并重新验证。
+\end{enumerate}
+
+
+\page{模拟 A · 输入左值与区间求和}
+\textbf{建议 55 分钟。} 本题为根据公开回忆改写的练习，采用下面明确列出的规则。用自己现有的 Java/MIPS 功能版开始，完成后在竞速版也跑一遍同类样例。
+
+\subsection{新增输入语句}
+\begin{verbatim}
+Stmt ::= ... | 'cin' '>>' LVal ';'
+\end{verbatim}
+\code{cin} 为保留字，\code{>>} 是一个 Token，仅用于这条语句。先将 \code{LVal} 的地址算一次，再读一个 \code{int}，写入该地址。接受整型变量和整型数组元素。输入或下标有副作用时，仍保持地址先于这次输入、且只求一次的顺序。错误码沿用本练习规定的 \code{i}（缺分号）、\code{h}（写常量）、\code{c}（未定义）、\code{e}（整数组或非整型左值）。找不到符号时无需再补类型错误。
+
+\subsection{新增二元运算}
+\begin{verbatim}
+MulExp ::= UnaryExp
+         | MulExp ('*' | '/' | '%' | '->') UnaryExp
+\end{verbatim}
+\code{->} 和乘除模同级、左结合，整型端点从左至右各求一次。$a\mathbin{\texttt{->}}b$ 为从 $a$ 到 $b$ 的闭区间求和。练习保证每次运算的端点满足 $-10000\le a\le b\le10000$，计算结果为 $\mathrm{int}$；允许出现在合法的整型常量表达式中。若任一端点类型不合规，在运算符所在行报 \code{e}。错误样例不会再测试范围违例。
+
+\subsection{测试目标}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+用例 & 运行输出或诊断 \\\midrule
+\code{cin\_array} & 输入依次为 \code{7}、\code{1}、\code{-4}。下标函数自己也读一个数。应输出 \code{7 -4 1}，最后一项为下标函数调用次数。\\
+\code{range\_rules} & 输入 \code{-4}、\code{0}。覆盖负端点、左结合、乘法同级、相等端点和常量数组长度，输出 \code{-10 13 19 7 5}。\\
+\code{once} & 两端各调用一次，返回 2 和 5，输出 \code{14 2}，其中 2 为副作用次数。\\
+\code{cycles} & 输入 \code{100}。第 $i$ 轮累加从 $i+1$ 到 $i+31$ 的区间，$i=0,\ldots,99$。结果为 \code{203050}。记录开关优化后的周期，或对比线性累加版与闭式 IR 版。\\
+\code{cin\_errors} & 第 4 行缺分号、第 5 行写常量、第 6 行写未定义变量，依次输出 \code{4 i}、\code{5 h}、\code{6 c}。\\
+\code{wrong\_types} & 第 3 行读取到字符变量，第 4 行以字符为求和端点，依次输出 \code{3 e}、\code{4 e}。\\
+\bottomrule
+\end{tabularx}
+可用 \code{FinalPrep/cases.json} 中的完整源程序，也可从最小样例开始，逐个加入边界。
+
+\subsection{可手输的最小样例}
+\begin{verbatim}
+int main() {
+    int x;
+    cin >> x;
+    printf("%d\n", x -> 4);
+    return 0;
+}
+\end{verbatim}
+输入 \code{2} 应输出 \code{9}，输入 \code{4} 应输出 \code{4}。
+
+\subsection{自检}
+重复输入与下标计算的顺序是否保持？\code{->} 仅加入一层时，\code{1 + 2 -> 4 * 2} 的括号怎样画？在 \code{ConstExp} 里同一个运算是否经过相同的数值规则？没有右方括号时，原有的 \code{k} 处理是否还能复用？
+
+\page{模拟 B · 声明式分支与纯一元运算}
+\textbf{建议 60 分钟。} 本题为根据 2024 年公开回忆改写的练习，缩小到整型。用独立副本练习，先画作用域和 IR，再动手写。
+
+\subsection{条件中声明变量}
+\begin{verbatim}
+Stmt ::= ... | 'if' '(' 'int' Ident '=' Exp ')' Stmt [ 'else' Stmt ]
+\end{verbatim}
+声明只限普通整型标量。进入该语句时创建新作用域，保存初始值到新变量，然后用新变量的零或非零决定分支。变量在两支都可见，语句结束就退出新作用域。初始值只求一次。练习没有在初值里引用正在声明的同名变量，仍允许遮蔽语句外的同名变量。分支若使用花括号，继续沿用已有块作用域规则。
+
+缺 \code{)} 报 \code{j}，语句结束后访问已退出的名字报 \code{c}。初始化类型须是 \code{int}，不符合时按本练习报 \code{e}。样例中分号属于分支体内的语句，条件声明后不另加分号。
+
+\subsection{纯一元加一}
+\begin{verbatim}
+UnaryOp ::= '+' | '-' | '!' | '++'
+\end{verbatim}
+\code{++} 表示对整型操作数的\textbf{值}加一，结果为 \code{int}，没有写回语义。若操作数本身含函数调用，仍只调用一次。可从 \code{return} 表达式、数组长度、函数实参等标准表达式入口使用。测试只使用不相邻的运算符记号串，如 \code{++ ++x} 和 \code{+ ++x}，不规定 \code{+++x}、\code{++++x} 的诊断。操作数非整型在运算符所在行报 \code{e}。加一结果保证在有符号整型范围内。
+
+\subsection{测试目标}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+用例 & 运行输出或诊断 \\\midrule
+\code{if\_scope\_0} & 初始化函数返回 0。先输出 \code{F 0}，再输出 \code{99 1}。第二行是外层变量及调用次数。\\
+\code{if\_scope\_4} & 初始化函数返回 4。先输出 \code{T 4}，再输出 \code{99 1}。\\
+\code{pure\_increment} & 覆盖常量数组长度、嵌套一元运算、返回表达式入口及独立表达式语句，输出 \code{5 4 9 6 1}。\\
+\code{scope\_error} & 在分支之后访问仅在头部声明的变量，输出 \code{3 c}。\\
+\code{missing\_rparen} & 头部缺右小括号，输出 \code{2 j}。\\
+\code{wrong\_type} & 对字符做本题定义的纯加一，输出 \code{3 e}。\\
+\bottomrule
+\end{tabularx}
+
+\subsection{可手输的最小样例}
+\begin{verbatim}
+int main() {
+    int x = 9;
+    if (int x = 2) { printf("%d %d\n", ++x, x); }
+    printf("%d\n", x);
+    return 0;
+}
+\end{verbatim}
+第一行输出 \code{3 2}，第二行输出 \code{9}。
+
+\subsection{自检}
+你新增的语法结点，用的是原来的声明结点还是一套新结点？\code{bindings()} 是在哪个结点上登记的？进入 else 之前是否错误地弹掉了声明作用域？执行 \code{++x} 后，下次读取 \code{x} 会发生什么？
+
+\page{两套模拟的实现提示与本地运行}
+下面是核对思路，适合做完模拟后对照。题面指定输出和优先级时逐条落实。
+
+\subsection{A 的降级}
+\begin{itemize}
+\item \code{cin} 在语义层先按已有表达式路径处理 \code{LVal}，从 \code{bindings} 获取 \code{Symbol}，检查可写性及整型标量结果。地址和下标求值复用普通赋值。IR 写成 \code{ADDRESS}、有结果的 \code{CALL @get\_int}、\code{STORE}。已有 MIPS 后端会为该内建调用生成服务号 5 的 syscall，并从 $\$v0$ 取结果。
+\item 将区间求和降级为 $(a+b)(b-a+1)/2$ 所需的普通整数 IR。先降低两个操作数并保存它们的 \code{Value}，重复用这个值。模拟给定范围下乘积安全，正式题范围扩大时要重新检查。可在乘法前除掉一个偶因子来降低溢出风险，并检验加减本身是否安全。常量路径可使用受检查的计算，共用这一数值规则。
+\item 若用循环作为参考，先写清数据范围及零次循环、端点相同、尾部计数溢出等情况。性能比较选择运行时端点变化且多次计算的用例，确认优化没有把输入和结果固定为某个样例。
+\end{itemize}
+
+\subsection{B 的降级}
+\begin{itemize}
+\item 在头部识别 \code{if (int ...)} 时复用 \code{VarDef} / \code{InitVal} 的结构，避免在头部强制读普通声明末尾的分号。语义层在遍历两支前创建一个作用域并绑定声明符号，遍历完恢复外层。
+\item IR 只生成一次初始化，按已绑定的声明符号取得唯一 \code{Slot}，用该值或者从该槽读取的值做条件。不重新降低初值表达式。若在 Parser 层拼原语法树，合成的 token 不应引入额外的错误或额外消费输入。
+\item \code{++} 的两个入口都要改。Parser 的 \code{unaryExp()} 和 \code{startsExp()} 接受它。语义检查整型，运行时可转成 \code{BINARY +} 与立即数 1。常量求值可加在 \code{Ir.unary()}，或在 \code{Lowering.constant()} 用同样规则求值。
+\end{itemize}
+
+\subsection{自测命令}
+以下从仓库根目录执行。脚本从指定源码目录或自有 ZIP 在临时目录编译，逐个比较准确的标准输出和错误文件，并打印运行周期。\code{--oracle} 对扩展题使用等价原文法样例，适合改代码之前核对预期。
+
+{\small
+\begin{verbatim}
+RUN=FinalPrep/verify.py
+PKG=/path/to/compiler
+python3 "$RUN" "$PKG" --suite baseline
+python3 "$RUN" "$PKG" --suite all --oracle
+python3 "$RUN" /path/to/your-practice-source --suite a
+python3 "$RUN" /path/to/your-practice-source --suite b
+\end{verbatim}
+}
+等价模式会跳过没有原文法对照的样例。实际做完新增语法后，使用不带 \code{--oracle} 的命令验证。MARS 路径可用 \code{--mars} 指定。
+
+\page{实现问答与故障定位}
+\begin{enumerate}
+\item \textbf{第 5 个参数如何传递？} 在现有竞速版普通调用中，参数下标 $i=0,1,2,3$ 进 $\$a0\ldots\$a3$；$i\ge4$ 写到调用现场的 $4i(\$sp)$。因此第五个是调用者 $16(\$sp)$。被调者再减去自己的帧大小 $F$ 后，从 $(F+16)$ 相对自身帧基址的位置读。未优化使用 $\$fp$，竞速版优化通常以 $\$sp$ 为帧基址并预留传参区。查 \code{Mips.call()}、\code{emitFunction()}。验证时选未被内联且确实使用第五参数的调用。
+\item \textbf{跨调用活跃值由谁保护？} $\$t*$、$\$a*$ 是调用者保存类寄存器，跨普通调用活跃的值需避开会被覆写的位置，或在调用周围保存。被调者使用了 $\$s*$ 等保存寄存器时，在入口和返回路径对应保存、恢复。$\$ra$ 是否需要保存取决于会不会被新的普通调用覆写；结果由 $\$v0$ 带回。
+\item \textbf{全局寄存器分配和临时值分配怎么做？} \code{LocalInterference} 在 IR CFG 上求跨块活跃信息。块内逆向扫，根据定义处的活跃集合连冲突边。 \code{allocateLocals()} 考虑引用热度、冲突关系并尝试着色策略。\code{allocateTemps()} 依据临时值活跃区间，结束后把寄存器归还给后续临时值，压力过大时把值放回栈。
+\item \textbf{数组参数怎么传？} 参数值是数组首地址，声明数组对象仍有自身槽。读元素先按元素宽度缩放下标，再取地址和加载。整型元素 4 字节，字符元素 1 字节。两个数组参数可能指向同一对象，调用或不确定地址上的写入后，旧的读取结果可能失效。
+\item \textbf{怎样保证逻辑短路？} \code{Lowering.condition()} 接收真假目标标签。 \code{\&\&} 的左操作数为真后才到右侧，\code{||} 的左操作数为假后才到右侧。用含输入或写全局变量的右操作数测试。普通按位运算通常要对两个操作数求值。
+\item \textbf{如何增加数组初值数量检查？} 在声明的语义检查中识别数组维度及常量长度、初值列表或字符串。按题面区分过多、过少和补零，字符串按题面确定是否计算终止字符。错误要绑定到指定行并使用指定码。对正确用例再验证局部和全局的初始化。
+\item \textbf{优化为什么安全？} 例如外提数组读取前，先确认循环内写入和调用不会修改同一对象。死代码删除保留调用、输入输出和可见内存写入。\code{bestAssembly()} 比较的是预计代价，最终以相同输入下的 MARS 周期和正确输出为准。
+\end{enumerate}
+
+\subsection{考场快速定位}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+现象 & 第一个检查点 \\\midrule
+编译器直接退出 & 工作目录、JDK 版本、\code{testfile.txt}，然后看 Lexer 或 Parser 的异常位置。\\
+该报错却生成汇编 & 检查新语句是否走到 \code{SemanticAnalyzer.statement()}，新表达式是否进入遍历。\\
+汇编可跑但值错 & 先关优化。查类型、符号槽、下标字节数、求值顺序、分支标签、调用参数。\\
+开优化才错 & 对比 IR，再缩小到写入、副作用、别名、跨调用活跃区间或新运算的处理。\\
+性能未改善 & 确认 \code{compiler.optimize} 和仿真器配置，查看动态统计里哪类指令增加。\\
+\bottomrule
+\end{tabularx}
+\end{document}
+
